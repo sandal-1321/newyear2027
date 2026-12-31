@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+ 
+
+<title>Happy New Year Akka ❤️</title>
+
+ 
+
+<style>
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+ 
+
+body {
+
+    font-family: 'Segoe UI', sans-serif;
+
+    background: radial-gradient(circle, #fff4b5, #f5c84c, #e9a92c);
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    color: #713b00;
+
+}
+
+ 
+
+.page {
+
+    display: none;
+
+    width: 90%;
+
+    max-width: 500px;
+
+    padding: 30px 20px;
+
+    animation: fade 1s ease;
+
+}
+
+ 
+
+.page.active {
+
+    display: block;
+
+}
+
+ 
+
+@keyframes fade {
+
+    from { opacity: 0; transform: scale(.8); }
+
+    to { opacity: 1; transform: scale(1); }
+
+}
+
+ 
+
+/* FIRST BOMB */
+
+ 
+
+.bomb {
+
+    width: 230px;
+
+    height: 230px;
+
+    margin: 25px auto;
+
+    border-radius: 50%;
+
+    background: radial-gradient(circle at 30% 25%, #fff5a5, #ffb700, #d87800);
+
+    box-shadow: 0 0 40px #ffb900;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-direction: column;
+
+    cursor: pointer;
+
+    animation: pulse 1.5s infinite;
+
+    border: 5px solid #fff2a5;
+
+}
+
+ 
+
+@keyframes pulse {
+
+    50% { transform: scale(1.08); }
+
+}
+
+ 
+
+.bomb span {
+
+    font-size: 65px;
+
+}
+
+ 
+
+.bomb h2 {
+
+    color: #783900;
+
+    font-size: 21px;
+
+}
+
+ 
+
+/* COUNTDOWN */
+
+ 
+
+#countdown {
+
+    font-size: 100px;
+
+    font-weight: bold;
+
+    color: #fff;
+
+    text-shadow: 0 0 20px #ff6600;
+
+}
+
+ 
+
+/* CARDS */
+
+ 
+
+.card {
+
+    background: rgba(255,255,255,.8);
+
+    padding: 35px 22px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 0 30px #d99a26;
+
+    border: 3px solid #ffe17b;
+
+}
+
+ 
+
+.card h1 {
+
+    color: #d17a00;
+
+    font-size: 32px;
+
+    margin-bottom: 20px;
+
+}
+
+ 
+
+.card p {
+
+    font-size: 19px;
+
+    line-height: 1.8;
+
+}
+
+ 
+
+.emoji {
+
+    font-size: 40px;
+
+    margin-bottom: 15px;
+
+}
+
+ 
+
+/* FIREWORKS */
+
+ 
+
+.firework {
+
+    position: fixed;
+
+    font-size: 35px;
+
+    pointer-events: none;
+
+    animation: explode 2s ease-out forwards;
+
+    z-index: 10;
+
+}
+
+ 
+
+@keyframes explode {
+
+    0% {
+
+        transform: scale(.2);
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        transform: scale(3) translateY(-100px);
+
+        opacity: 0;
+
+    }
+
+}
+
+ 
+
+
+
+</style>
+
+</head>
+
+ 
+
+<body>
+ 
+<!-- PAGE 1: BOMB -->
+
+ 
+
+<div class="page active" id="page1">
+
+ 
+
+    <h1>🎉 A Special Surprise 🎉</h1>
+
+ 
+
+    <div class="bomb" onclick="startSurprise()">
+
+        <span>💣</span>
+
+        <h2>TOUCH HERE ❤️</h2>
+
+    </div>
+
+ 
+
+    <h2>For My Akka 💛</h2>
+
+    <p>Something special is waiting for you!</p>
+
+ 
+
+</div>
+
+ 
+
+<!-- PAGE 2: COUNTDOWN -->
+
+ 
+
+<div class="page" id="page2">
+
+    <h1>Get Ready Akka! ❤️</h1>
+
+    <div id="countdown">3</div>
+
+    <h2>🎆 Happy New Year 🎆</h2>
+
+</div>
+
+ 
+
+<!-- PAGE 3: NEW YEAR -->
+
+ 
+
+<div class="page" id="page3">
+
+ 
+
+    <div class="card">
+
+        <div class="emoji">🎆🌸💛</div>
+
+ 
+
+        <h1>Happy New Year, Akka!</h1>
+
+ 
+
+        <p>
+
+        Yesterday is gone, and today is a new beginning
+
+        filled with hope and happiness.
+
+        I sincerely wish you a wonderful year ahead.
+
+        Stay safe, take care of your health, enjoy every
+
+        little moment and make beautiful memories.
+
+        May all your dreams come true! ❤️
+
+        </p>
+
+ 
+
+    </div>
+
+ 
+
+</div>
+
+ 
+
+<!-- PAGE 4: SORRY -->
+
+ 
+
+<div class="page" id="page4">
+
+ 
+
+    <div class="card">
+
+        <div class="emoji">🧸💛🥺</div>
+
+ 
+
+        <h2>New Year, New Hopes, Endless Happiness ❤️🌸✨</h2>
+
+ 
+
+        <p>
+
+        A new year brings new hopes and fresh beginnings. ❤️
+
+        If I've ever hurt you unintentionally, I'm truly sorry. 
+        Let's forget the past, leave all misunderstandings behind, and welcome a fresh start with a smile. ❤️✨
+
+        Your kindness and presence will always be special to me, Akka.
+
+        Wishing you a year filled with happiness, success, and beautiful memories. ❤️✨
+
+        </p>
+
+ 
+
+    </div>
+
+ 
+
+</div>
+
+ 
+
+<!-- PAGE 5: PROMISE -->
+
+ 
+
+<div class="page" id="page5">
+
+ 
+
+    <div class="card">
+
+        <div class="emoji">❤️🌹</div>
+
+ 
+
+        <h1>One Promise, Akka</h1>
+
+ 
+
+        <p>
+              No matter where life takes us...
+
+              Even if distance comes between us...
+
+              Even if silence replaces our conversations...
+
+              I want you to know that I will always be there for you, Akka.
+ 
+              You will forever hold a special place in my heart. ❤️
+
+              Always stay happy!
+
+        </p>
+
+ 
+
+    </div>
+
+ 
+
+</div>
+
+ 
+
+<!-- PAGE 6: FINAL BLAST -->
+
+ 
+
+<div class="page" id="page6">
+
+ 
+
+    <div class="emoji" style="font-size:100px">
+
+        💣
+
+    </div>
+
+ 
+
+    <h1>One Last Surprise!</h1>
+
+ 
+
+    <h2>3... 2... 1...</h2>
+
+ 
+
+</div>
+
+ 
+
+<!-- PAGE 7: GOODBYE -->
+
+ 
+
+<div class="page" id="page7">
+
+ 
+
+    <div class="emoji">🎆💛🌸</div>
+
+ 
+
+    <h1>Happy New Year, Akka!</h1>
+    <p>
+
+    Whatever happens, you will always be special to me.
+    Take care and keep smiling! 🥰
+
+    </p>
+
+ 
+
+</div>
+
+ 
+
+<script>
+
+ 
+
+/* PAGE NAVIGATION */
+
+ 
+
+function showPage(number) {
+
+ 
+
+    document.querySelectorAll(".page").forEach(page => {
+
+        page.classList.remove("active");
+
+    });
+
+ 
+
+    document.getElementById("page" + number)
+
+        .classList.add("active");
+
+}
+
+ 
+
+/* FIREWORKS */
+
+ 
+
+function blast() {
+
+ 
+
+    const symbols = ["🎆", "✨", "🎇", "💥", "🌟", "🎉"];
+
+ 
+
+    for (let i = 0; i < 45; i++) {
+
+ 
+
+        let firework = document.createElement("div");
+
+ 
+
+        firework.className = "firework";
+
+ 
+
+        firework.innerHTML =
+
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+ 
+
+        firework.style.left = Math.random() * 100 + "vw";
+
+        firework.style.top = Math.random() * 100 + "vh";
+
+ 
+
+        document.body.appendChild(firework);
+
+ 
+
+        setTimeout(() => {
+
+            firework.remove();
+
+        }, 2000);
+
+    }
+
+}
+
+ 
+
+/* COUNTDOWN */
+
+ 
+
+function countdown(callback) {
+
+ 
+
+    let count = 3;
+
+ 
+
+    showPage(2);
+
+ 
+
+    document.getElementById("countdown").innerHTML = count;
+
+ 
+
+    let timer = setInterval(() => {
+
+ 
+
+        count--;
+
+ 
+
+        if (count > 0) {
+
+ 
+
+            document.getElementById("countdown").innerHTML = count;
+
+ 
+
+        } else {
+
+ 
+
+            clearInterval(timer);
+
+ 
+
+            document.getElementById("countdown").innerHTML = "🎆";
+
+ 
+
+            blast();
+
+ 
+
+            setTimeout(callback, 2000);
+
+        }
+
+ 
+
+    }, 1000);
+
+}
+
+ 
+
+/* AUTOMATIC CARDS */
+
+ 
+
+function showCard(pageNumber, duration, next) {
+
+ 
+
+    showPage(pageNumber);
+
+ 
+
+    setTimeout(next, duration * 1000);
+
+}
+
+ 
+
+/* START SURPRISE */
+
+ 
+
+function startSurprise() {
+
+ 
+
+    showPage(2);
+    countdown(() => {
+        showCard(3, 5, () => {
+            showCard(4, 5, () => {
+
+                showCard(5, 5, () => {
+
+ 
+
+                    finalBlast();
+
+ 
+
+                });
+
+ 
+
+            });
+
+ 
+
+        });
+
+ 
+
+    });
+
+ 
+
+}
+
+ 
+
+/* FINAL BLAST */
+
+ 
+
+function finalBlast() {
+
+ 
+
+    showPage(6);
+
+ 
+
+    countdown(() => {
+
+ 
+
+        showPage(7);
+
+ 
+
+        blast();
+
+ 
+
+    });
+
+ 
+
+}
+
+
+ 
+
+</script>
+
+ 
+
+</body>
+
+</html>
